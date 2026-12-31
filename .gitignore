@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+**/.DS_Store
+*.iml
+app/src/main/assets/okay-cosmos_android.ppn
+app/src/main/assets/picovoice_params_en.pv
